@@ -1,0 +1,4 @@
+Scenario: Verify login with credentials
+  Given user is on login page
+  When user enters username "Logesh" and password "1234"
+  Then login should be successful
